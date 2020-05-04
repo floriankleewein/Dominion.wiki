@@ -1,0 +1,1 @@
+The reset button is only a developer-tool to empty the playerList on the server. Now we avoid, that we constantly have to restart the server for the same purpose.
