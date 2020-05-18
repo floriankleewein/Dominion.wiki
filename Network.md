@@ -18,4 +18,4 @@ Tasks --> build [but clean first!!!])
 
 If you want to see what happens on the server start the server with:
 
-**screen -d -m java -cp localtestserver.jar com.group7.localtestserver.Main**
+**screen -cp localtestserver.jar com.group7.localtestserver.Main**
