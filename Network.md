@@ -1,6 +1,5 @@
 # Remember
-* Never forget to register your Classes
-* Always have the same order of registered Classes in ClientConnecter AND TestServer
+* Never forget to register your Classes in ClassRegistration
 
 # Setup Server
 1. Build .jar File with Gradle (In Android Studio left there is a gradle button, then you have to go localtestserver --> 
